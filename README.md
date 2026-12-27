@@ -1,42 +1,20 @@
- # Counsel Pro
+# CounselPro
 
-[![Node.js](https://img.shields.io/badge/Node.js-16.x-green.svg)](https://nodejs.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Angular Version](https://img.shields.io/badge/Angular-v14-red)](https://angular.io/)
-[![Built with Tailwind CSS](https://img.shields.io/badge/Built_with-Tailwind_CSS-blueviolet?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+![Angular](https://img.shields.io/badge/Angular-16324f?style=flat) ![TypeScript](https://img.shields.io/badge/TypeScript-126e65?style=flat) ![Tailwind](https://img.shields.io/badge/Tailwind-455a79?style=flat)
 
-![Screenshot](screenshots/homepage.png)
+A counseling landing page with a service overview and contact form mockup.
 
-CourselPro: Your ultimate student counsel guide, powered by Angular and Tailwind for seamless navigation and sleek design.
+![CounselPro homepage](screenshots/homepage.png)
 
-## Installation
+## Getting started
 
-To get started, follow these steps:
+The contact form is a front-end prototype. Connect a delivery service before collecting inquiries.
 
-1. Clone this repository to your local machine.
+Install Bun and Node.js, then run the development server at [localhost:4200](http://localhost:4200).
 
-```bash
-git clone https://github.com/haroonsaifi17/CounselPro.git && cd CounselPro
+```sh
+bun install --frozen-lockfile
+bun run start
 ```
 
-2. Install project dependencies using npm
-
-```bash
-npm install
-```
-
-## Usage
-
-To run the app, use the following command:
-
-```bash
-npm run ng serve
-```
-
-### Contribution:
-
-Contributions are welcome! Feel free to submit pull requests or open issues for any suggestions, bug fixes, or improvements.
-
-### License:
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Use `bun run build` to compile the application.
